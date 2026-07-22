@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "771918386542",
+    "project_id": "remotecamera-2631e",
+    "storage_bucket": "remotecamera-2631e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771918386542:android:fca789acb3622c59c59d7f",
+        "android_client_info": {
+          "package_name": "com.example.record"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDac1YTlONNRDfLiI7dek2x1hsLhpr_dN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
